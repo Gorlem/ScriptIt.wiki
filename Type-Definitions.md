@@ -1,9 +1,9 @@
 # Biome
-Key | Description
-----|------------
-`id` | Interal id
-`name` | Display name
-`category` | Category
+Key | Type | Description
+----|------|------------
+`id` | `string` | Interal id
+`name` | `string` | Display name
+`category` | `string` | Category
 
 # Item
 Key | Type | Description
