@@ -48,4 +48,39 @@ Key | Type | Description
 Key | Type | Description
 ----|------|------------
 `x` | `double` | x position
-`x` | `double` | x position
+`y` | `double` | y position
+`z` | `double` | z position
+
+# Objective
+Key | Type | Description
+----|------|------------
+`id` | `string` | Id of objective
+`name` | `string` | Name of objective
+`critierion` | `string` | Source of the scores
+`render_type` | `string` | Render type, either `HEARTS` or `INTEGER`
+`scores` | `list<Score>` | See [Score](#score)
+
+# Score
+Key | Type | Description
+----|------|------------
+`player` | `string` | Player name
+`score` | `int` | Score value
+
+# Team
+Key | Type | Description
+----|------|------------
+`id` | `string` | Id of team
+`name` | `string` | Name of team
+`prefix` | `string` | Prefix
+`suffix` | `string` | Suffix
+`color` | `string` | Color associated with team
+`players` | `list<string>` | Names of players in team
+
+# Player
+Key | Type | Description
+----|------|------------
+`uuid` | `string` | Unique identifier
+`name` | `string` | Name of player
+`formatted` | `string` | Display name
+`team` | `string` | Id of team
+`gamemode` | `string` | Gamemode
