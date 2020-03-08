@@ -84,3 +84,11 @@ Key | Type | Description
 `formatted` | `string` | Display name
 `team` | `string` | Id of team
 `gamemode` | `string` | Gamemode
+
+# Target
+Key | Type | Description
+----|------|------------
+`type` | `string` | Either `BLOCK` or `ENTITY`
+`position` | `Position` | See [Position](#position)
+`block` | `Block` | See [Block](#block)
+`entity` | `Entity` | See [Entitiy](#entity)
