@@ -1,0 +1,1 @@
+Fire when you join a new server or local world.
