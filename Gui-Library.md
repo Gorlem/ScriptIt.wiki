@@ -5,7 +5,7 @@ Key | Type | Description
 `gui.button_count` | `int` | Amount of buttons in current screen
 `gui.active_screen` | `Item` | Item at stack, see [Item](Type-Definitions#item)
 `gui.click_slot(int\|list<int> slot, SlotAction action = "PICKUP", int button = 0)` | `null` | See [Slot Action](#slot-action)
-`gui.click_button(int\|list<int> button) | `null` | Click on an button
+`gui.click_button(int\|list<int> button)` | `null` | Click on an button
 `gui.find_slot(string item_id)` | `int` | Returns the first slot with the given item
 `gui.get_item(int slot)` | Item | Returns the [Item](Type-Definitions#item) from the slot
 
